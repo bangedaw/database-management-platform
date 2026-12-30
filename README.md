@@ -1,4 +1,6 @@
-# IF3110_K03_12 — Database Management Platform
+# Database Management Platform
+
+IF3110 · K03_12
 
 Platform untuk mengatur akses ke database bersama, menjelajahi schema dan data, serta menjalankan
 migration secara terkontrol. Backend Go (modular monolith) yang melayani JSON API di `/api` dan frontend
